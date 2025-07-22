@@ -28,43 +28,54 @@ ChildCareMate is a full-stack web application designed to support parents and ca
 
 ### 1. Clone the repository
 
-```bash
 step 1.
+
+```
 git clone https://github.com/Dhanshree37/ChildCareMate.git
 cd ChildCareMate
+```
 
 2. Install dependencies
 
+```
 cd backend
 npm install
 
 cd ../frontend
 npm install
+```
 
 3. Setup environment variables
 Create a .env file inside the backend/ directory:
 
+```
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=yourPassword
 DB_NAME=autism_app
 JWT_SECRET=yourSuperSecretKey
+```
 
 4. Run the application
 Use a split terminal or open two terminals:
 
 Backend
+```
 cd backend
 npm start
+```
 
 Frontend
+```
 cd frontend
 npm start
+```
 
 Then open your browser at:
 👉 http://localhost:3000
 
-```
+---
+
 ### 🛠 Tech Stack
 
 **Frontend:**
@@ -78,7 +89,7 @@ Then open your browser at:
 - JWT for Auth  
 - bcrypt for password hashing  
 
-
+---
 
 ### ⚠️ Disclaimer  
 This project uses various images and audio clips that may not be under an open license. They are used for educational/demo purposes only.  
